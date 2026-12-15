@@ -1,0 +1,501 @@
+claim_id,policy_type,claim_amount,incident_date,filed_date,documents,description
+CLM00001,Health,32700,2025-04-06,2025-04-06,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was hospitalised in Pune for dengue fever and treated for 7 days.
+CLM00002,Motor,127700,2025-06-13,2025-06-25,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Kochi and water entered the engine of my parked car.
+CLM00003,Health,15900,2026-04-16,2026-04-25,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription;pharmacy_bills,I fractured my wrist after a fall at home in Mumbai and needed a cast.
+CLM00004,Health,66500,2025-08-22,2025-12-15,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pre_authorisation_letter,Cataract surgery was performed on one eye at an eye hospital in Kochi.
+CLM00005,Health,51100,2026-12-01,2026-12-07,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was hospitalised in Indore for dengue fever and treated for 4 days.
+CLM00006,Health,23200,2025-11-29,2025-11-30,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Kochi with severe food poisoning for 3 days.
+CLM00007,Home,138700,2026-02-10,2026-02-16,claim_form;id_proof;property_proof;photos;fire_brigade_report;repair_estimate,A short circuit caused a fire in the bedroom of my house in Indore.
+CLM00008,Home,130900,2025-08-13,2025-08-16,claim_form;id_proof;property_proof;photos;repair_estimate;weather_report,Cyclonic winds and heavy rain damaged the roof and living room of my house in Hyderabad.
+CLM00009,Home,50100,2026-09-03,2026-11-21,claim_form;id_proof;property_proof;photos;repair_estimate,A pipe burst and water damaged the walls and furniture in the kitchen of my flat in Bengaluru.
+CLM00010,Home,19300,2025-10-28,2025-10-30,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices,A voltage surge in Kochi damaged my television and refrigerator.
+CLM00011,Motor,538700,2026-01-18,2026-01-19,claim_form;driving_license;rc_book,My vehicle was stolen from a railway station stand in Madurai.
+CLM00012,Health,15500,2025-09-04,2025-09-05,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Jaipur with severe food poisoning for 2 days.
+CLM00013,Home,274000,2026-03-10,2026-03-22,claim_form;id_proof;property_proof;photos;fire_brigade_report;repair_estimate;purchase_invoices,A short circuit caused a fire in the kitchen of my house in Madurai.
+CLM00014,Home,40700,2025-12-13,2025-12-14,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices;photos,A voltage surge in Madurai damaged my television and refrigerator.
+CLM00015,Motor,128700,2025-10-13,2025-12-13,claim_form;driving_license;rc_book;photos;towing_receipt,Heavy rain flooded the street in Jaipur and water entered the engine of my parked car.
+CLM00016,Health,85800,2025-02-25,2025-02-28,claim_form;id_proof;discharge_summary;pharmacy_bills;lab_reports,I underwent an emergency appendix surgery at a hospital in Madurai.
+CLM00017,Health,376900,2026-04-19,2026-04-20,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter;pharmacy_bills,"I had chest pain and was admitted in Chennai, where an angioplasty was done."
+CLM00018,Motor,25100,2025-08-07,2025-08-10,claim_form;driving_license;repair_estimate;photos,"My car was rear-ended in a market street in Lucknow, damaging the bumper and tail lamp."
+CLM00019,Home,351400,2026-11-09,2026-11-18,claim_form;id_proof;property_proof;photos;fire_brigade_report;purchase_invoices,A short circuit caused a fire in the terrace of my house in Kolkata.
+CLM00020,Health,124400,2025-03-24,2025-06-28,claim_form;id_proof;discharge_summary;doctor_prescription;pharmacy_bills;lab_reports,I underwent an emergency appendix surgery at a hospital in Hyderabad.
+CLM00021,Home,362100,2025-11-20,2025-11-24,claim_form;id_proof;property_proof;photos,A short circuit caused a fire in the terrace of my house in Ahmedabad.
+CLM00022,Home,52800,2026-04-15,2026-04-15,claim_form;id_proof;property_proof;photos;repair_estimate;purchase_invoices,A pipe burst and water damaged the walls and furniture in the terrace of my flat in Pune.
+CLM00023,Health,19000,2025-06-11,2025-06-13,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Bengaluru with severe food poisoning for 6 days.
+CLM00024,Motor,122700,2025-09-28,2025-10-10,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Jaipur and water entered the engine of my parked car.
+CLM00025,Motor,27100,2025-02-22,2025-02-26,claim_form;driving_license;rc_book;repair_estimate;photos;police_report,"My car was rear-ended on the national highway in Hyderabad, damaging the bumper and tail lamp."
+CLM00026,Motor,454000,2025-01-10,2025-01-13,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from a parking area in Chennai.
+CLM00027,Motor,122600,2025-02-10,2025-03-03,claim_form;driving_license;rc_book;repair_estimate;photos;police_report;towing_receipt,"I collided with a divider on the national highway in Kochi; the bonnet, radiator and front bumper were damaged."
+CLM00028,Home,69900,2025-06-16,2025-07-01,claim_form;id_proof;property_proof;photos;repair_estimate;purchase_invoices,A pipe burst and water damaged the walls and furniture in the bedroom of my flat in Ahmedabad.
+CLM00029,Home,60700,2025-06-13,2025-06-14,claim_form;id_proof;property_proof;photos;repair_estimate;purchase_invoices,A pipe burst and water damaged the walls and furniture in the garage of my flat in Chennai.
+CLM00030,Health,38500,2025-08-17,2025-08-29,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was hospitalised in Indore for dengue fever and treated for 3 days.
+CLM00031,Motor,8400,2025-12-06,2025-12-17,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Delhi and the front fairing and headlight broke.
+CLM00032,Home,99100,2026-01-30,2026-02-03,claim_form;id_proof;property_proof;photos;fire_brigade_report;repair_estimate,A short circuit caused a fire in the bedroom of my house in Mumbai.
+CLM00033,Home,44000,2025-07-21,2025-07-29,claim_form;id_proof;property_proof;photos;repair_estimate,A pipe burst and water damaged the walls and furniture in the terrace of my flat in Chennai.
+CLM00034,Motor,27100,2025-10-30,2025-11-02,claim_form;driving_license;rc_book;repair_estimate;photos;police_report,"My car was rear-ended on a flyover in Jaipur, damaging the bumper and tail lamp."
+CLM00035,Health,146300,2025-08-04,2025-10-10,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;lab_reports,I underwent an emergency appendix surgery at a hospital in Ahmedabad.
+CLM00036,Motor,70100,2025-03-28,2025-03-29,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Coimbatore and water entered the engine of my parked car.
+CLM00037,Motor,82100,2025-03-16,2025-03-27,claim_form;driving_license;rc_book;repair_estimate;photos;police_report;towing_receipt,"I collided with a divider on a flyover in Bengaluru; the bonnet, radiator and front bumper were damaged."
+CLM00038,Health,271700,2026-03-12,2026-03-25,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter,"I had chest pain and was admitted in Madurai, where an angioplasty was done."
+CLM00039,Motor,11000,2026-09-02,2026-09-28,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Chennai.
+CLM00040,Motor,17200,2026-05-02,2026-05-10,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Jaipur.
+CLM00041,Health,35200,2025-12-10,2025-12-11,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;doctor_prescription,I was treated for typhoid in Indore and stayed 6 days in hospital.
+CLM00042,Motor,126600,2025-07-31,2025-08-03,claim_form;driving_license;rc_book;photos,Heavy rain flooded the street in Mumbai and water entered the engine of my parked car.
+CLM00043,Home,30000,2026-03-06,2026-03-24,claim_form;id_proof;property_proof;photos;repair_estimate;weather_report,Cyclonic winds and heavy rain damaged the roof and terrace of my house in Indore.
+CLM00044,Health,290200,2025-05-11,2025-05-22,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter,"I had chest pain and was admitted in Coimbatore, where an angioplasty was done."
+CLM00045,Home,13500,2025-12-02,2026-02-19,claim_form;id_proof;repair_estimate;purchase_invoices,A voltage surge in Kolkata damaged my television and refrigerator.
+CLM00046,Motor,10000,2026-10-28,2026-10-30,claim_form;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Lucknow.
+CLM00047,Motor,173600,2026-04-22,2026-05-09,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,"I collided with a divider on the ring road in Lucknow; the bonnet, radiator and front bumper were damaged."
+CLM00048,Health,44300,2025-11-16,2025-11-21,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was treated for typhoid in Mumbai and stayed 7 days in hospital.
+CLM00049,Health,54700,2025-02-12,2025-02-17,claim_form;hospital_bill;discharge_summary;doctor_prescription,Cataract surgery was performed on one eye at an eye hospital in Madurai.
+CLM00050,Motor,93100,2026-04-16,2026-04-18,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from a railway station stand in Bengaluru.
+CLM00051,Health,51200,2026-08-30,2026-09-09,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription,Cataract surgery was performed on one eye at an eye hospital in Madurai.
+CLM00052,Motor,8400,2025-01-30,2025-02-01,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in an office parking lot in Indore.
+CLM00053,Health,23400,2025-07-15,2025-07-15,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription,I fractured my wrist after a fall at home in Coimbatore and needed a cast.
+CLM00054,Motor,112100,2026-11-11,2026-11-12,claim_form;driving_license;repair_estimate;photos;towing_receipt,"I collided with a divider outside my house in Coimbatore; the bonnet, radiator and front bumper were damaged."
+CLM00055,Health,41100,2025-11-20,2025-11-27,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pre_authorisation_letter,Cataract surgery was performed on one eye at an eye hospital in Kolkata.
+CLM00056,Motor,76400,2025-07-18,2025-08-10,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Pune and water entered the engine of my parked car.
+CLM00057,Motor,8300,2026-05-18,2026-05-18,claim_form;driving_license;rc_book;photos,A stone cracked the windshield while I was driving near Hyderabad.
+CLM00058,Motor,14400,2026-02-15,2026-02-25,claim_form;driving_license;rc_book;repair_estimate;photos;police_report,"My car was rear-ended near the bus stand in Coimbatore, damaging the bumper and tail lamp."
+CLM00059,Health,14700,2026-09-26,2026-10-01,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Mumbai with severe food poisoning for 4 days.
+CLM00060,Motor,203100,2025-08-01,2025-08-09,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Coimbatore and water entered the engine of my parked car.
+CLM00061,Health,15100,2025-08-26,2025-08-28,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription;pharmacy_bills,I fractured my wrist after a fall at home in Mumbai and needed a cast.
+CLM00062,Motor,18400,2026-03-12,2026-03-28,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Bengaluru.
+CLM00063,Motor,6500,2025-10-23,2025-10-28,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Hyderabad and the front fairing and headlight broke.
+CLM00064,Motor,397800,2026-09-11,2026-09-18,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from outside my house in Madurai.
+CLM00065,Motor,44300,2026-04-27,2026-06-19,claim_form;driving_license;rc_book;repair_estimate;photos,"My car was rear-ended in an office parking lot in Ahmedabad, damaging the bumper and tail lamp."
+CLM00066,Health,61500,2025-04-18,2025-04-20,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription,Cataract surgery was performed on one eye at an eye hospital in Mumbai.
+CLM00067,Home,284100,2025-11-28,2025-11-30,claim_form;id_proof;property_proof;police_fir;purchase_invoices,Burglars broke into my home in Madurai and took electronics and valuables.
+CLM00068,Motor,18100,2026-01-06,2026-04-13,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked outside my house in Indore.
+CLM00069,Health,48400,2026-10-08,2026-10-08,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription,Cataract surgery was performed on one eye at an eye hospital in Lucknow.
+CLM00070,Health,96700,2026-06-06,2026-06-13,claim_form;id_proof;discharge_summary;doctor_prescription;pharmacy_bills,I underwent an emergency appendix surgery at a hospital in Hyderabad.
+CLM00071,Health,34000,2025-03-13,2025-03-13,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pre_authorisation_letter,Cataract surgery was performed on one eye at an eye hospital in Coimbatore.
+CLM00072,Motor,8900,2026-05-17,2026-06-16,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked outside my house in Delhi.
+CLM00073,Home,102300,2026-01-28,2026-01-29,claim_form;id_proof;property_proof;photos;repair_estimate,Cyclonic winds and heavy rain damaged the roof and ground floor of my house in Delhi.
+CLM00074,Motor,14700,2026-10-30,2026-11-05,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked outside my house in Chennai.
+CLM00075,Home,198700,2025-05-28,2025-05-31,claim_form;id_proof;property_proof;photos;repair_estimate,Cyclonic winds and heavy rain damaged the roof and ground floor of my house in Mumbai.
+CLM00076,Motor,133100,2025-11-21,2025-11-25,claim_form;driving_license;rc_book;repair_estimate;photos;police_report;towing_receipt,"I collided with a divider on the national highway in Bengaluru; the bonnet, radiator and front bumper were damaged."
+CLM00077,Health,21300,2026-03-21,2026-03-29,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was treated for typhoid in Indore and stayed 6 days in hospital.
+CLM00078,Home,75000,2026-08-03,2026-08-07,claim_form;id_proof;property_proof;photos;fire_brigade_report;purchase_invoices,A short circuit caused a fire in the bedroom of my house in Mumbai.
+CLM00079,Health,113200,2026-04-22,2026-04-28,claim_form;id_proof;hospital_bill;doctor_prescription;pharmacy_bills,I underwent an emergency appendix surgery at a hospital in Mumbai.
+CLM00080,Home,26400,2026-01-29,2026-01-31,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices,A voltage surge in Bengaluru damaged my television and refrigerator.
+CLM00081,Home,144800,2026-12-04,2026-12-04,claim_form;id_proof;property_proof;photos;fire_brigade_report;purchase_invoices,A short circuit caused a fire in the bedroom of my house in Kolkata.
+CLM00082,Health,74500,2026-11-07,2026-11-15,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was hospitalised in Indore for dengue fever and treated for 6 days.
+CLM00083,Health,130200,2025-05-16,2025-05-17,claim_form;id_proof;hospital_bill;doctor_prescription;pharmacy_bills;lab_reports,I underwent an emergency appendix surgery at a hospital in Ahmedabad.
+CLM00084,Health,51900,2025-03-19,2025-03-22,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription;pharmacy_bills,I fractured my wrist after a fall at home in Indore and needed a cast.
+CLM00085,Motor,14300,2025-09-26,2025-10-04,claim_form;repair_estimate;photos,My two-wheeler skidded on a wet road in Indore and the front fairing and headlight broke.
+CLM00086,Health,18400,2025-03-06,2025-03-07,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was treated for typhoid in Bengaluru and stayed 5 days in hospital.
+CLM00087,Health,28700,2026-07-05,2026-07-06,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pre_authorisation_letter,Cataract surgery was performed on one eye at an eye hospital in Ahmedabad.
+CLM00088,Motor,335700,2026-05-17,2026-05-17,claim_form;driving_license;rc_book;police_fir;keys_declaration,My vehicle was stolen from a railway station stand in Ahmedabad.
+CLM00089,Health,26400,2026-10-23,2026-10-25,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription;pharmacy_bills,I fractured my wrist after a fall at home in Madurai and needed a cast.
+CLM00090,Motor,470000,2025-09-07,2025-11-19,claim_form;driving_license;rc_book;police_fir;keys_declaration,My vehicle was stolen from a parking area in Pune.
+CLM00091,Home,23600,2025-01-03,2025-01-16,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices,A voltage surge in Bengaluru damaged my television and refrigerator.
+CLM00092,Motor,12200,2025-11-28,2025-11-29,claim_form;driving_license;rc_book;photos,My two-wheeler skidded on a wet road in Kochi and the front fairing and headlight broke.
+CLM00093,Motor,8000,2026-05-31,2026-05-31,claim_form;driving_license;rc_book;photos,A stone cracked the windshield while I was driving near Mumbai.
+CLM00094,Motor,95700,2026-03-31,2026-03-31,claim_form;driving_license;rc_book;repair_estimate,Heavy rain flooded the street in Madurai and water entered the engine of my parked car.
+CLM00095,Motor,16200,2026-06-28,2026-07-28,claim_form;driving_license;rc_book;repair_estimate;photos,"My car was rear-ended on a flyover in Jaipur, damaging the bumper and tail lamp."
+CLM00096,Motor,120200,2025-08-22,2025-08-25,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Bengaluru and water entered the engine of my parked car.
+CLM00097,Motor,9200,2026-05-01,2026-05-19,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Kolkata.
+CLM00098,Motor,15300,2026-07-30,2026-08-04,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked near a traffic signal in Bengaluru.
+CLM00099,Health,403600,2025-08-06,2025-08-11,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,"I had chest pain and was admitted in Kolkata, where an angioplasty was done."
+CLM00100,Motor,311100,2026-09-29,2026-10-10,claim_form;driving_license;rc_book;police_fir;keys_declaration,My vehicle was stolen from a parking area in Indore.
+CLM00101,Health,181500,2025-05-27,2025-05-28,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter,"I had chest pain and was admitted in Jaipur, where an angioplasty was done."
+CLM00102,Health,31500,2025-11-16,2025-11-17,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription,Cataract surgery was performed on one eye at an eye hospital in Mumbai.
+CLM00103,Health,20200,2026-03-01,2026-03-06,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;doctor_prescription,I was treated for typhoid in Chennai and stayed 6 days in hospital.
+CLM00104,Motor,14200,2025-08-14,2025-08-16,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked near a traffic signal in Delhi.
+CLM00105,Motor,138500,2026-03-17,2026-03-21,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Chennai and water entered the engine of my parked car.
+CLM00106,Motor,159800,2026-08-13,2026-08-24,claim_form;driving_license;rc_book;police_fir,My vehicle was stolen from a railway station stand in Kochi.
+CLM00107,Motor,763900,2026-01-06,2026-01-13,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from a parking area in Hyderabad.
+CLM00108,Motor,11900,2025-12-08,2025-12-10,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked near a traffic signal in Pune.
+CLM00109,Health,45800,2025-09-20,2025-09-20,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was hospitalised in Kochi for dengue fever and treated for 4 days.
+CLM00110,Motor,182700,2026-11-29,2026-12-04,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Lucknow and water entered the engine of my parked car.
+CLM00111,Home,31600,2025-12-27,2026-01-01,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices;photos,A voltage surge in Indore damaged my television and refrigerator.
+CLM00112,Health,41500,2026-06-04,2026-06-09,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription;pharmacy_bills,I fractured my wrist after a fall at home in Coimbatore and needed a cast.
+CLM00113,Motor,80900,2025-12-18,2026-01-31,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Coimbatore and water entered the engine of my parked car.
+CLM00114,Home,415500,2025-12-13,2025-12-15,claim_form;id_proof;property_proof;photos;fire_brigade_report,A short circuit caused a fire in the garage of my house in Chennai.
+CLM00115,Health,64800,2025-06-03,2025-06-17,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was hospitalised in Bengaluru for dengue fever and treated for 6 days.
+CLM00116,Motor,121800,2026-10-21,2026-10-25,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Delhi and water entered the engine of my parked car.
+CLM00117,Health,55700,2025-11-13,2025-11-13,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;doctor_prescription,I was treated for typhoid in Ahmedabad and stayed 7 days in hospital.
+CLM00118,Motor,21900,2026-06-04,2026-06-13,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Lucknow and the front fairing and headlight broke.
+CLM00119,Health,39200,2025-06-19,2025-06-24,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;doctor_prescription,I was treated for typhoid in Ahmedabad and stayed 3 days in hospital.
+CLM00120,Health,96100,2025-09-02,2025-09-03,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was hospitalised in Delhi for dengue fever and treated for 3 days.
+CLM00121,Motor,20600,2026-01-27,2026-01-28,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Indore.
+CLM00122,Health,65600,2026-06-13,2026-06-29,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pre_authorisation_letter,Cataract surgery was performed on one eye at an eye hospital in Indore.
+CLM00123,Home,263400,2026-04-07,2026-04-08,claim_form;id_proof;property_proof;police_fir;purchase_invoices;photos,Burglars broke into my home in Lucknow and took electronics and valuables.
+CLM00124,Home,132000,2025-10-21,2025-10-21,claim_form;id_proof;property_proof;fire_brigade_report;purchase_invoices,A short circuit caused a fire in the ground floor of my house in Chennai.
+CLM00125,Home,140400,2026-06-25,2026-07-02,claim_form;id_proof;photos;repair_estimate,Cyclonic winds and heavy rain damaged the roof and terrace of my house in Lucknow.
+CLM00126,Motor,8400,2026-05-27,2026-05-27,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked near the bus stand in Pune.
+CLM00127,Health,19800,2026-06-21,2026-06-27,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was hospitalised in Madurai for dengue fever and treated for 5 days.
+CLM00128,Home,165200,2026-10-06,2026-12-06,claim_form;id_proof;property_proof;photos;fire_brigade_report;repair_estimate,A short circuit caused a fire in the kitchen of my house in Kolkata.
+CLM00129,Motor,82700,2026-05-06,2026-05-29,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Mumbai and water entered the engine of my parked car.
+CLM00130,Health,29200,2026-06-12,2026-08-21,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;doctor_prescription,I was treated for typhoid in Bengaluru and stayed 2 days in hospital.
+CLM00131,Motor,8900,2025-12-06,2026-03-30,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Hyderabad.
+CLM00132,Motor,18800,2026-05-25,2026-05-29,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on a flyover in Kolkata.
+CLM00133,Motor,6100,2025-11-25,2025-11-29,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked near the bus stand in Lucknow.
+CLM00134,Motor,12300,2025-12-28,2025-12-28,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Hyderabad.
+CLM00135,Health,52200,2025-05-27,2025-06-14,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pre_authorisation_letter,Cataract surgery was performed on one eye at an eye hospital in Ahmedabad.
+CLM00136,Home,100800,2026-01-15,2026-01-21,claim_form;id_proof;property_proof;photos;repair_estimate;weather_report,Cyclonic winds and heavy rain damaged the roof and living room of my house in Mumbai.
+CLM00137,Motor,10200,2025-07-10,2025-07-10,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked near a traffic signal in Jaipur.
+CLM00138,Health,36600,2025-05-19,2025-05-20,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription,Cataract surgery was performed on one eye at an eye hospital in Hyderabad.
+CLM00139,Home,239400,2025-10-25,2025-10-29,claim_form;id_proof;property_proof;photos;repair_estimate,Cyclonic winds and heavy rain damaged the roof and kitchen of my house in Madurai.
+CLM00140,Home,24800,2026-04-24,2026-04-29,claim_form;property_proof;photos;repair_estimate;purchase_invoices,A pipe burst and water damaged the walls and furniture in the ground floor of my flat in Lucknow.
+CLM00141,Home,30000,2026-08-12,2026-08-15,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices,A voltage surge in Jaipur damaged my television and refrigerator.
+CLM00142,Motor,11200,2025-07-06,2025-07-12,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Coimbatore.
+CLM00143,Health,79400,2025-10-18,2025-11-03,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pharmacy_bills;lab_reports,I underwent an emergency appendix surgery at a hospital in Kochi.
+CLM00144,Home,177600,2026-11-06,2026-11-07,claim_form;id_proof;purchase_invoices,Burglars broke into my home in Ahmedabad and took electronics and valuables.
+CLM00145,Health,14600,2026-08-09,2026-08-10,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Indore with severe food poisoning for 2 days.
+CLM00146,Motor,136000,2026-12-07,2026-12-10,claim_form;driving_license;rc_book;repair_estimate;photos;police_report;towing_receipt,"I collided with a divider on the ring road in Coimbatore; the bonnet, radiator and front bumper were damaged."
+CLM00147,Motor,435600,2026-02-13,2026-02-24,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from outside my house in Coimbatore.
+CLM00148,Motor,10200,2026-01-29,2026-01-31,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Delhi.
+CLM00149,Home,161100,2025-11-12,2025-11-15,claim_form;id_proof;property_proof;photos;repair_estimate;weather_report,Cyclonic winds and heavy rain damaged the roof and bedroom of my house in Indore.
+CLM00150,Health,58600,2026-11-20,2026-12-01,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was hospitalised in Kochi for dengue fever and treated for 3 days.
+CLM00151,Health,36400,2026-08-07,2026-08-10,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Indore with severe food poisoning for 3 days.
+CLM00152,Health,38100,2025-04-10,2025-04-10,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription;pharmacy_bills,I fractured my wrist after a fall at home in Bengaluru and needed a cast.
+CLM00153,Motor,13000,2025-05-21,2025-06-25,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on a flyover in Kochi.
+CLM00154,Health,54100,2026-09-24,2026-09-26,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;doctor_prescription,I was treated for typhoid in Kochi and stayed 6 days in hospital.
+CLM00155,Health,35700,2026-03-03,2026-03-09,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription;pharmacy_bills,I fractured my wrist after a fall at home in Kochi and needed a cast.
+CLM00156,Health,47400,2025-06-24,2025-06-29,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was treated for typhoid in Jaipur and stayed 7 days in hospital.
+CLM00157,Health,310500,2025-07-28,2025-07-31,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,"I had chest pain and was admitted in Mumbai, where an angioplasty was done."
+CLM00158,Motor,14700,2026-05-05,2026-06-04,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Indore.
+CLM00159,Health,23800,2026-09-17,2026-09-24,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription,I fractured my wrist after a fall at home in Coimbatore and needed a cast.
+CLM00160,Health,128200,2025-10-08,2025-10-12,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription,I underwent an emergency appendix surgery at a hospital in Kochi.
+CLM00161,Motor,45000,2026-07-06,2026-07-07,claim_form;driving_license;rc_book;photos,Heavy rain flooded the street in Kolkata and water entered the engine of my parked car.
+CLM00162,Motor,111500,2025-02-23,2025-03-01,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Mumbai and water entered the engine of my parked car.
+CLM00163,Motor,24100,2026-05-03,2026-05-09,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Bengaluru.
+CLM00164,Health,147200,2025-06-29,2025-07-15,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pharmacy_bills,I underwent an emergency appendix surgery at a hospital in Delhi.
+CLM00165,Motor,20200,2025-01-10,2025-01-22,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on the national highway in Chennai.
+CLM00166,Motor,105900,2025-07-17,2025-07-20,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Delhi and water entered the engine of my parked car.
+CLM00167,Home,200700,2025-07-17,2025-07-23,claim_form;id_proof;property_proof;police_fir;purchase_invoices;photos,Burglars broke into my home in Madurai and took electronics and valuables.
+CLM00168,Motor,6200,2025-11-28,2025-11-28,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked outside my house in Indore.
+CLM00169,Home,372000,2026-04-22,2026-04-28,claim_form;id_proof;property_proof;repair_estimate,A short circuit caused a fire in the terrace of my house in Kolkata.
+CLM00170,Motor,311100,2026-09-13,2026-09-16,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from a parking area in Madurai.
+CLM00171,Motor,157000,2026-01-06,2026-01-10,claim_form;driving_license;rc_book;repair_estimate;photos,"I collided with a divider in a market street in Lucknow; the bonnet, radiator and front bumper were damaged."
+CLM00172,Motor,109600,2025-07-30,2025-07-30,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Chennai and water entered the engine of my parked car.
+CLM00173,Health,33400,2025-11-12,2025-11-18,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pre_authorisation_letter,Cataract surgery was performed on one eye at an eye hospital in Kochi.
+CLM00174,Health,49600,2025-03-12,2025-04-19,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pre_authorisation_letter,Cataract surgery was performed on one eye at an eye hospital in Indore.
+CLM00175,Home,171000,2026-01-27,2026-02-25,claim_form;id_proof;property_proof;photos;repair_estimate,Cyclonic winds and heavy rain damaged the roof and living room of my house in Hyderabad.
+CLM00176,Motor,200900,2025-01-04,2025-01-27,claim_form;driving_license;rc_book,My vehicle was stolen from a railway station stand in Bengaluru.
+CLM00177,Health,29200,2025-04-26,2025-04-27,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription,I fractured my wrist after a fall at home in Ahmedabad and needed a cast.
+CLM00178,Motor,58500,2025-02-15,2025-02-16,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,"I collided with a divider outside my house in Jaipur; the bonnet, radiator and front bumper were damaged."
+CLM00179,Motor,20600,2026-08-15,2026-08-20,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Lucknow and the front fairing and headlight broke.
+CLM00180,Health,298300,2025-06-29,2025-07-06,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter;pharmacy_bills,"I had chest pain and was admitted in Pune, where an angioplasty was done."
+CLM00181,Health,42100,2025-07-08,2025-07-10,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription,Cataract surgery was performed on one eye at an eye hospital in Chennai.
+CLM00182,Health,34000,2025-09-06,2025-09-06,claim_form;id_proof;hospital_bill;discharge_summary;pre_authorisation_letter,Cataract surgery was performed on one eye at an eye hospital in Indore.
+CLM00183,Motor,17100,2026-09-10,2026-09-16,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Coimbatore.
+CLM00184,Motor,22600,2025-01-16,2025-02-03,claim_form;driving_license;rc_book;repair_estimate;photos;police_report,"My car was rear-ended in an office parking lot in Lucknow, damaging the bumper and tail lamp."
+CLM00185,Motor,11400,2025-10-17,2025-10-21,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Madurai and the front fairing and headlight broke.
+CLM00186,Motor,162200,2025-11-24,2025-12-02,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Hyderabad and water entered the engine of my parked car.
+CLM00187,Home,206800,2025-10-30,2025-11-06,claim_form;id_proof;property_proof;police_fir;purchase_invoices;photos,Burglars broke into my home in Kolkata and took electronics and valuables.
+CLM00188,Motor,14100,2026-05-16,2026-05-24,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Kolkata.
+CLM00189,Home,68600,2025-03-02,2025-03-29,claim_form;id_proof;property_proof;photos;repair_estimate,Cyclonic winds and heavy rain damaged the roof and bedroom of my house in Mumbai.
+CLM00190,Health,32800,2026-06-02,2026-06-02,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was treated for typhoid in Indore and stayed 2 days in hospital.
+CLM00191,Health,55500,2026-11-22,2026-11-22,claim_form;id_proof;hospital_bill;pharmacy_bills,I was hospitalised in Ahmedabad for dengue fever and treated for 2 days.
+CLM00192,Motor,6800,2026-02-11,2026-02-12,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Bengaluru and the front fairing and headlight broke.
+CLM00193,Motor,280500,2026-05-03,2026-05-05,claim_form;rc_book;police_fir,My vehicle was stolen from a parking area in Jaipur.
+CLM00194,Motor,29300,2025-02-13,2025-02-17,claim_form;driving_license;rc_book;repair_estimate;photos,"My car was rear-ended on the national highway in Bengaluru, damaging the bumper and tail lamp."
+CLM00195,Motor,19800,2025-11-19,2025-11-19,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Hyderabad.
+CLM00196,Motor,7900,2026-11-25,2026-12-06,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Lucknow and the front fairing and headlight broke.
+CLM00197,Home,202200,2025-08-26,2025-11-20,claim_form;id_proof;property_proof;police_fir;purchase_invoices,Burglars broke into my home in Lucknow and took electronics and valuables.
+CLM00198,Home,110100,2026-03-19,2026-04-04,claim_form;id_proof;property_proof;police_fir;purchase_invoices,Burglars broke into my home in Lucknow and took electronics and valuables.
+CLM00199,Motor,129500,2026-02-03,2026-02-09,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Bengaluru and water entered the engine of my parked car.
+CLM00200,Motor,28500,2025-04-16,2025-04-20,claim_form;driving_license;rc_book;repair_estimate;police_report,"My car was rear-ended near a traffic signal in Chennai, damaging the bumper and tail lamp."
+CLM00201,Motor,5300,2026-07-27,2026-08-03,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Jaipur.
+CLM00202,Home,32100,2025-03-20,2025-03-22,claim_form;id_proof;property_proof;photos;purchase_invoices,A pipe burst and water damaged the walls and furniture in the living room of my flat in Ahmedabad.
+CLM00203,Motor,5700,2026-09-28,2026-09-30,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Jaipur and the front fairing and headlight broke.
+CLM00204,Motor,21900,2026-02-12,2026-02-13,claim_form;driving_license;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on a flyover in Coimbatore.
+CLM00205,Home,111200,2026-07-13,2026-07-14,claim_form;id_proof;property_proof;police_fir;purchase_invoices,Burglars broke into my home in Jaipur and took electronics and valuables.
+CLM00206,Motor,10700,2026-02-23,2026-03-05,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on the ring road in Madurai.
+CLM00207,Health,122200,2026-06-03,2026-06-06,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;lab_reports,I underwent an emergency appendix surgery at a hospital in Pune.
+CLM00208,Home,136500,2026-07-31,2026-08-05,claim_form;id_proof;property_proof;repair_estimate,Cyclonic winds and heavy rain damaged the roof and garage of my house in Lucknow.
+CLM00209,Home,60800,2025-08-15,2025-08-21,claim_form;id_proof;property_proof;photos;repair_estimate;weather_report,Cyclonic winds and heavy rain damaged the roof and kitchen of my house in Lucknow.
+CLM00210,Motor,376700,2025-04-29,2025-05-18,claim_form;driving_license;rc_book;keys_declaration;non_traceable_certificate,My vehicle was stolen from a railway station stand in Lucknow.
+CLM00211,Home,44100,2025-04-28,2025-06-03,claim_form;id_proof;photos;purchase_invoices,A pipe burst and water damaged the walls and furniture in the terrace of my flat in Hyderabad.
+CLM00212,Motor,13500,2026-04-19,2026-04-22,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Ahmedabad.
+CLM00213,Motor,324300,2025-01-05,2025-01-08,claim_form;driving_license;rc_book;police_fir;keys_declaration,My vehicle was stolen from a railway station stand in Mumbai.
+CLM00214,Health,74900,2026-05-17,2026-05-18,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;lab_reports,I underwent an emergency appendix surgery at a hospital in Lucknow.
+CLM00215,Health,314100,2025-11-01,2025-11-08,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter,"I had chest pain and was admitted in Jaipur, where an angioplasty was done."
+CLM00216,Home,24400,2026-09-03,2026-09-05,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices;photos,A voltage surge in Ahmedabad damaged my television and refrigerator.
+CLM00217,Motor,490000,2025-05-24,2025-05-28,claim_form;driving_license;rc_book;police_fir;keys_declaration,My vehicle was stolen from outside my house in Mumbai.
+CLM00218,Motor,11300,2026-10-31,2026-11-04,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Jaipur.
+CLM00219,Health,225700,2026-07-05,2026-09-02,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,"I had chest pain and was admitted in Kolkata, where an angioplasty was done."
+CLM00220,Motor,11700,2026-01-11,2026-01-15,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Jaipur.
+CLM00221,Health,27100,2025-02-03,2025-02-04,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;doctor_prescription,I was treated for typhoid in Lucknow and stayed 6 days in hospital.
+CLM00222,Motor,19000,2026-10-10,2026-10-17,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Coimbatore.
+CLM00223,Motor,109300,2025-10-27,2025-11-19,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Lucknow and water entered the engine of my parked car.
+CLM00224,Motor,20400,2025-09-11,2025-09-13,claim_form;driving_license;repair_invoice;photos,A stone cracked the windshield while I was driving near Mumbai.
+CLM00225,Health,246000,2026-06-12,2026-06-12,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter;pharmacy_bills,"I had chest pain and was admitted in Coimbatore, where an angioplasty was done."
+CLM00226,Health,159200,2026-01-02,2026-01-08,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,"I had chest pain and was admitted in Coimbatore, where an angioplasty was done."
+CLM00227,Home,25400,2026-05-12,2026-05-17,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices,A voltage surge in Pune damaged my television and refrigerator.
+CLM00228,Health,173600,2026-12-07,2026-12-10,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,"I had chest pain and was admitted in Chennai, where an angioplasty was done."
+CLM00229,Home,124900,2026-10-03,2026-10-03,claim_form;id_proof;property_proof;police_fir;purchase_invoices;photos,Burglars broke into my home in Indore and took electronics and valuables.
+CLM00230,Motor,63900,2025-01-09,2025-01-12,claim_form;driving_license;rc_book;repair_estimate;photos;police_report;towing_receipt,"I collided with a divider in an office parking lot in Kolkata; the bonnet, radiator and front bumper were damaged."
+CLM00231,Health,35000,2025-05-21,2025-06-02,claim_form;hospital_bill;discharge_summary;lab_reports;doctor_prescription,I was treated for typhoid in Indore and stayed 3 days in hospital.
+CLM00232,Motor,11900,2025-06-05,2025-06-06,claim_form;driving_license;repair_estimate,Someone scraped the side doors of my car while it was parked on the national highway in Ahmedabad.
+CLM00233,Home,20500,2025-05-24,2025-05-27,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices;photos,A voltage surge in Indore damaged my television and refrigerator.
+CLM00234,Motor,149400,2026-02-06,2026-02-10,claim_form;rc_book;photos;police_report,"I collided with a divider near a traffic signal in Pune; the bonnet, radiator and front bumper were damaged."
+CLM00235,Motor,21100,2025-11-21,2025-12-17,claim_form;driving_license;rc_book;repair_estimate;photos,"My car was rear-ended in an office parking lot in Coimbatore, damaging the bumper and tail lamp."
+CLM00236,Motor,15700,2025-03-11,2025-03-11,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked outside my house in Delhi.
+CLM00237,Motor,11700,2025-03-26,2025-04-02,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Chennai and the front fairing and headlight broke.
+CLM00238,Health,24400,2026-10-12,2026-10-14,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Hyderabad with severe food poisoning for 2 days.
+CLM00239,Health,450800,2025-02-26,2025-03-03,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter;pharmacy_bills,"I had chest pain and was admitted in Hyderabad, where an angioplasty was done."
+CLM00240,Motor,145900,2025-06-20,2025-06-27,claim_form;driving_license;rc_book;repair_estimate;photos;police_report,"I collided with a divider on the national highway in Bengaluru; the bonnet, radiator and front bumper were damaged."
+CLM00241,Motor,166300,2026-04-12,2026-04-12,claim_form;driving_license;rc_book;repair_estimate;photos;police_report;towing_receipt,"I collided with a divider near the bus stand in Madurai; the bonnet, radiator and front bumper were damaged."
+CLM00242,Health,36200,2026-06-06,2026-06-06,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was hospitalised in Indore for dengue fever and treated for 4 days.
+CLM00243,Motor,10000,2026-07-21,2026-08-01,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on the ring road in Pune.
+CLM00244,Home,94300,2025-02-23,2025-03-01,claim_form;id_proof;property_proof;photos;repair_estimate,Cyclonic winds and heavy rain damaged the roof and terrace of my house in Delhi.
+CLM00245,Motor,15900,2026-01-13,2026-01-16,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on the ring road in Kolkata.
+CLM00246,Motor,85800,2026-07-14,2026-07-21,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Madurai and water entered the engine of my parked car.
+CLM00247,Health,106700,2025-11-11,2025-11-13,claim_form;hospital_bill;discharge_summary;doctor_prescription,I underwent an emergency appendix surgery at a hospital in Chennai.
+CLM00248,Motor,129300,2026-01-17,2026-01-21,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Kolkata and water entered the engine of my parked car.
+CLM00249,Health,327000,2026-02-07,2026-02-18,claim_form;discharge_summary;lab_reports;pre_authorisation_letter,"I had chest pain and was admitted in Jaipur, where an angioplasty was done."
+CLM00250,Health,200600,2026-04-23,2026-04-24,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter,"I had chest pain and was admitted in Delhi, where an angioplasty was done."
+CLM00251,Motor,20300,2025-12-02,2025-12-02,claim_form;driving_license;rc_book,"My car was rear-ended on a flyover in Lucknow, damaging the bumper and tail lamp."
+CLM00252,Motor,141700,2025-04-07,2025-04-11,claim_form;driving_license;rc_book;repair_estimate;police_report,"I collided with a divider in an office parking lot in Delhi; the bonnet, radiator and front bumper were damaged."
+CLM00253,Health,24100,2026-08-20,2026-08-26,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was treated for typhoid in Bengaluru and stayed 3 days in hospital.
+CLM00254,Health,33800,2025-02-13,2025-02-15,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;doctor_prescription,I was treated for typhoid in Chennai and stayed 7 days in hospital.
+CLM00255,Home,191800,2026-04-02,2026-04-03,claim_form;id_proof;property_proof;photos;fire_brigade_report;repair_estimate;purchase_invoices,A short circuit caused a fire in the garage of my house in Jaipur.
+CLM00256,Home,325500,2026-06-23,2026-06-29,claim_form;id_proof;property_proof;photos;fire_brigade_report;repair_estimate;purchase_invoices,A short circuit caused a fire in the terrace of my house in Ahmedabad.
+CLM00257,Motor,12100,2026-02-02,2026-02-06,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on the ring road in Kolkata.
+CLM00258,Motor,10700,2025-06-13,2025-07-13,claim_form;driving_license;rc_book;repair_estimate;photos,"My car was rear-ended on a flyover in Jaipur, damaging the bumper and tail lamp."
+CLM00259,Motor,157500,2025-06-27,2025-07-13,claim_form;driving_license;rc_book;repair_estimate;photos,"I collided with a divider in an office parking lot in Hyderabad; the bonnet, radiator and front bumper were damaged."
+CLM00260,Motor,170500,2026-07-31,2026-08-04,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Lucknow and water entered the engine of my parked car.
+CLM00261,Home,50800,2025-05-14,2025-05-19,claim_form;property_proof;photos;repair_estimate,Cyclonic winds and heavy rain damaged the roof and kitchen of my house in Mumbai.
+CLM00262,Motor,12800,2026-11-10,2026-11-12,claim_form;driving_license;rc_book;photos,My two-wheeler skidded on a wet road in Chennai and the front fairing and headlight broke.
+CLM00263,Motor,27500,2026-07-30,2026-08-01,claim_form;driving_license;rc_book;repair_estimate;photos;police_report,"My car was rear-ended on a flyover in Hyderabad, damaging the bumper and tail lamp."
+CLM00264,Health,21400,2026-08-10,2026-08-10,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Pune with severe food poisoning for 3 days.
+CLM00265,Motor,8200,2025-03-21,2025-03-21,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on the ring road in Mumbai.
+CLM00266,Motor,15500,2025-09-13,2025-09-14,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Ahmedabad.
+CLM00267,Health,13700,2026-01-23,2026-01-26,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription;pharmacy_bills,I fractured my wrist after a fall at home in Lucknow and needed a cast.
+CLM00268,Motor,535900,2025-01-21,2025-01-21,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from outside my house in Indore.
+CLM00269,Motor,27500,2026-09-21,2026-09-26,claim_form;driving_license;rc_book;repair_estimate;photos,"My car was rear-ended near a traffic signal in Delhi, damaging the bumper and tail lamp."
+CLM00270,Home,113200,2026-07-08,2026-07-15,claim_form;id_proof;property_proof;photos;fire_brigade_report;repair_estimate;purchase_invoices,A short circuit caused a fire in the ground floor of my house in Ahmedabad.
+CLM00271,Motor,14400,2026-03-14,2026-03-16,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Pune.
+CLM00272,Motor,7500,2025-11-12,2025-11-23,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Pune.
+CLM00273,Health,48200,2025-09-27,2025-09-30,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pre_authorisation_letter,Cataract surgery was performed on one eye at an eye hospital in Ahmedabad.
+CLM00274,Motor,8700,2026-07-09,2026-07-15,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Indore.
+CLM00275,Motor,10500,2025-08-30,2025-09-02,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in an office parking lot in Kochi.
+CLM00276,Health,57800,2026-04-05,2026-04-05,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was hospitalised in Indore for dengue fever and treated for 6 days.
+CLM00277,Motor,9200,2026-10-05,2026-11-04,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Lucknow and the front fairing and headlight broke.
+CLM00278,Motor,87900,2025-01-13,2025-01-16,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Delhi and water entered the engine of my parked car.
+CLM00279,Health,25800,2025-04-14,2025-04-14,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Bengaluru with severe food poisoning for 3 days.
+CLM00280,Health,35200,2026-02-16,2026-02-21,claim_form;id_proof;hospital_bill;discharge_summary,I was treated for typhoid in Kolkata and stayed 7 days in hospital.
+CLM00281,Motor,21300,2026-12-03,2026-12-07,claim_form;driving_license;rc_book;photos,A stone cracked the windshield while I was driving near Chennai.
+CLM00282,Motor,15900,2025-04-02,2025-04-07,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in an office parking lot in Mumbai.
+CLM00283,Motor,14900,2026-06-03,2026-06-05,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Madurai and the front fairing and headlight broke.
+CLM00284,Motor,8500,2025-10-08,2025-10-15,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on the ring road in Mumbai.
+CLM00285,Motor,255300,2026-07-19,2026-07-22,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from a parking area in Ahmedabad.
+CLM00286,Motor,4100,2025-10-03,2025-10-09,claim_form;repair_estimate;photos,My two-wheeler skidded on a wet road in Madurai and the front fairing and headlight broke.
+CLM00287,Health,38000,2026-09-15,2026-11-17,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Indore with severe food poisoning for 5 days.
+CLM00288,Home,106600,2025-04-15,2025-04-18,claim_form;id_proof;property_proof;police_fir;purchase_invoices;photos,Burglars broke into my home in Kolkata and took electronics and valuables.
+CLM00289,Motor,88600,2025-10-11,2025-10-13,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,"I collided with a divider on a flyover in Kochi; the bonnet, radiator and front bumper were damaged."
+CLM00290,Motor,189700,2025-01-27,2025-02-02,claim_form;driving_license;rc_book;repair_estimate;photos,"I collided with a divider near the bus stand in Pune; the bonnet, radiator and front bumper were damaged."
+CLM00291,Health,12900,2025-08-16,2025-08-23,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription,I fractured my wrist after a fall at home in Kolkata and needed a cast.
+CLM00292,Health,394000,2025-09-22,2025-09-22,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,"I had chest pain and was admitted in Ahmedabad, where an angioplasty was done."
+CLM00293,Health,18200,2026-01-16,2026-01-29,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Ahmedabad with severe food poisoning for 2 days.
+CLM00294,Motor,20400,2025-07-19,2025-07-19,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Indore.
+CLM00295,Health,52600,2026-04-14,2026-05-10,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;doctor_prescription,I was treated for typhoid in Kochi and stayed 2 days in hospital.
+CLM00296,Motor,13400,2025-10-08,2025-10-08,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on the national highway in Lucknow.
+CLM00297,Motor,7000,2026-05-04,2026-05-07,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on the national highway in Jaipur.
+CLM00298,Motor,28300,2025-11-16,2025-11-28,claim_form;driving_license;repair_estimate;photos,"My car was rear-ended in an office parking lot in Madurai, damaging the bumper and tail lamp."
+CLM00299,Motor,731900,2026-12-05,2026-12-08,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from a parking area in Mumbai.
+CLM00300,Home,47500,2026-06-01,2026-06-01,claim_form;id_proof;property_proof;police_fir;purchase_invoices;photos,Burglars broke into my home in Delhi and took electronics and valuables.
+CLM00301,Motor,15200,2026-11-01,2026-12-15,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Kolkata.
+CLM00302,Home,205300,2026-11-09,2026-11-11,claim_form;id_proof;property_proof;photos;fire_brigade_report;repair_estimate;purchase_invoices,A short circuit caused a fire in the terrace of my house in Kolkata.
+CLM00303,Motor,91300,2025-04-19,2025-04-20,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Jaipur and water entered the engine of my parked car.
+CLM00304,Health,20900,2026-05-08,2026-05-22,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Lucknow with severe food poisoning for 3 days.
+CLM00305,Motor,25600,2026-10-22,2026-11-05,claim_form;rc_book;photos;police_report,"My car was rear-ended on the ring road in Ahmedabad, damaging the bumper and tail lamp."
+CLM00306,Motor,20600,2026-03-13,2026-03-19,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Coimbatore.
+CLM00307,Health,37000,2025-04-06,2025-04-18,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was hospitalised in Chennai for dengue fever and treated for 7 days.
+CLM00308,Motor,10300,2026-10-27,2026-11-05,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Bengaluru.
+CLM00309,Home,85000,2026-01-24,2026-01-25,claim_form;id_proof;property_proof,A pipe burst and water damaged the walls and furniture in the garage of my flat in Mumbai.
+CLM00310,Health,23700,2026-11-02,2026-11-02,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Indore with severe food poisoning for 3 days.
+CLM00311,Motor,143600,2026-10-19,2026-10-25,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,"I collided with a divider in an office parking lot in Ahmedabad; the bonnet, radiator and front bumper were damaged."
+CLM00312,Motor,17600,2026-05-19,2026-05-19,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on the ring road in Chennai.
+CLM00313,Motor,15600,2026-08-10,2026-08-13,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Chennai.
+CLM00314,Motor,15400,2025-01-01,2025-04-12,claim_form;driving_license;rc_book;repair_estimate,Someone scraped the side doors of my car while it was parked in a market street in Coimbatore.
+CLM00315,Home,41700,2026-04-11,2026-06-09,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices,A voltage surge in Kochi damaged my television and refrigerator.
+CLM00316,Motor,10900,2025-10-26,2025-11-05,claim_form;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Madurai.
+CLM00317,Health,41000,2025-05-04,2025-05-05,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription,I fractured my wrist after a fall at home in Chennai and needed a cast.
+CLM00318,Home,62700,2026-04-07,2026-04-12,claim_form;id_proof;property_proof;photos;repair_estimate;weather_report,Cyclonic winds and heavy rain damaged the roof and garage of my house in Coimbatore.
+CLM00319,Health,13300,2025-07-01,2025-07-05,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Coimbatore with severe food poisoning for 7 days.
+CLM00320,Health,112100,2025-09-12,2025-09-19,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pharmacy_bills,I underwent an emergency appendix surgery at a hospital in Bengaluru.
+CLM00321,Motor,14900,2026-07-15,2026-07-26,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Coimbatore.
+CLM00322,Home,26100,2025-07-02,2025-07-08,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices;photos,A voltage surge in Pune damaged my television and refrigerator.
+CLM00323,Health,289000,2025-10-20,2025-10-31,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,"I had chest pain and was admitted in Madurai, where an angioplasty was done."
+CLM00324,Home,69600,2025-10-21,2025-10-22,claim_form;id_proof;property_proof;photos;repair_estimate,Cyclonic winds and heavy rain damaged the roof and kitchen of my house in Kochi.
+CLM00325,Health,66200,2026-10-25,2026-11-06,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;lab_reports,I underwent an emergency appendix surgery at a hospital in Madurai.
+CLM00326,Health,95300,2025-09-15,2025-09-15,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription,I underwent an emergency appendix surgery at a hospital in Madurai.
+CLM00327,Motor,14700,2025-07-21,2025-07-29,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Indore.
+CLM00328,Health,82000,2025-05-14,2025-05-18,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pharmacy_bills,I underwent an emergency appendix surgery at a hospital in Coimbatore.
+CLM00329,Motor,20200,2026-11-09,2026-11-14,claim_form;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked near the bus stand in Chennai.
+CLM00330,Motor,8200,2025-06-13,2025-09-16,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on a flyover in Bengaluru.
+CLM00331,Motor,122000,2026-05-02,2026-05-07,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Bengaluru and water entered the engine of my parked car.
+CLM00332,Home,337600,2025-04-27,2025-04-29,claim_form;id_proof;property_proof;photos;fire_brigade_report,A short circuit caused a fire in the terrace of my house in Ahmedabad.
+CLM00333,Motor,145000,2025-06-21,2025-07-08,claim_form;driving_license;repair_estimate;towing_receipt,Heavy rain flooded the street in Chennai and water entered the engine of my parked car.
+CLM00334,Home,39700,2026-03-22,2026-03-23,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices;photos,A voltage surge in Ahmedabad damaged my television and refrigerator.
+CLM00335,Health,27000,2025-08-22,2025-08-22,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was hospitalised in Chennai for dengue fever and treated for 4 days.
+CLM00336,Home,93800,2025-03-16,2025-03-21,claim_form;property_proof;photos;repair_estimate;weather_report,Cyclonic winds and heavy rain damaged the roof and terrace of my house in Coimbatore.
+CLM00337,Motor,53700,2026-05-01,2026-05-07,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Hyderabad and water entered the engine of my parked car.
+CLM00338,Motor,18600,2025-05-07,2025-05-11,claim_form;rc_book;photos,My two-wheeler skidded on a wet road in Madurai and the front fairing and headlight broke.
+CLM00339,Motor,69700,2026-06-09,2026-06-23,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Kochi and water entered the engine of my parked car.
+CLM00340,Motor,6700,2026-07-17,2026-07-28,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Jaipur and the front fairing and headlight broke.
+CLM00341,Health,15100,2026-11-03,2026-11-03,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Hyderabad with severe food poisoning for 4 days.
+CLM00342,Motor,11000,2026-08-04,2026-08-04,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Pune.
+CLM00343,Motor,18400,2026-01-04,2026-01-05,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Mumbai.
+CLM00344,Motor,159600,2025-05-24,2025-05-25,claim_form;driving_license;rc_book;repair_estimate;photos;police_report;towing_receipt,"I collided with a divider on a flyover in Coimbatore; the bonnet, radiator and front bumper were damaged."
+CLM00345,Home,21700,2026-08-16,2026-11-29,claim_form;id_proof;property_proof;photos;repair_estimate;purchase_invoices,A pipe burst and water damaged the walls and furniture in the kitchen of my flat in Madurai.
+CLM00346,Motor,165000,2026-08-27,2026-08-29,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Chennai and water entered the engine of my parked car.
+CLM00347,Health,25000,2026-09-21,2026-09-30,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription,I fractured my wrist after a fall at home in Coimbatore and needed a cast.
+CLM00348,Health,59000,2026-01-03,2026-01-06,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was treated for typhoid in Coimbatore and stayed 6 days in hospital.
+CLM00349,Motor,8300,2026-02-02,2026-02-11,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Pune.
+CLM00350,Health,55300,2026-07-12,2026-07-13,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription,Cataract surgery was performed on one eye at an eye hospital in Chennai.
+CLM00351,Health,47100,2025-12-20,2025-12-22,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pre_authorisation_letter,Cataract surgery was performed on one eye at an eye hospital in Delhi.
+CLM00352,Health,37100,2026-09-09,2026-09-10,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription,Cataract surgery was performed on one eye at an eye hospital in Kochi.
+CLM00353,Health,52600,2025-01-23,2025-02-02,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was hospitalised in Kolkata for dengue fever and treated for 2 days.
+CLM00354,Motor,16400,2026-02-20,2026-02-24,claim_form;driving_license;rc_book;photos,My two-wheeler skidded on a wet road in Mumbai and the front fairing and headlight broke.
+CLM00355,Health,40200,2025-08-13,2025-08-16,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Madurai with severe food poisoning for 4 days.
+CLM00356,Home,41100,2026-08-28,2026-08-31,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices;photos,A voltage surge in Lucknow damaged my television and refrigerator.
+CLM00357,Motor,388500,2025-07-01,2025-07-06,claim_form;driving_license;rc_book;police_fir;keys_declaration,My vehicle was stolen from a parking area in Mumbai.
+CLM00358,Health,15000,2026-11-26,2026-11-26,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Lucknow with severe food poisoning for 2 days.
+CLM00359,Health,22500,2026-08-13,2026-08-15,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Delhi with severe food poisoning for 6 days.
+CLM00360,Motor,11300,2025-01-08,2025-01-08,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Coimbatore and the front fairing and headlight broke.
+CLM00361,Health,74800,2026-08-02,2026-08-06,claim_form;id_proof;hospital_bill;lab_reports;pharmacy_bills,I was hospitalised in Kolkata for dengue fever and treated for 7 days.
+CLM00362,Motor,18300,2025-09-17,2025-09-21,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Lucknow.
+CLM00363,Home,20400,2025-04-13,2025-04-30,claim_form;id_proof;property_proof;repair_estimate,A voltage surge in Lucknow damaged my television and refrigerator.
+CLM00364,Motor,484100,2025-05-29,2025-06-07,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from a railway station stand in Lucknow.
+CLM00365,Health,21200,2026-11-03,2026-11-06,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Bengaluru with severe food poisoning for 3 days.
+CLM00366,Health,280000,2026-09-06,2026-09-06,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter,"I had chest pain and was admitted in Lucknow, where an angioplasty was done."
+CLM00367,Health,263600,2026-08-24,2026-08-27,claim_form;id_proof;hospital_bill;discharge_summary,"I had chest pain and was admitted in Jaipur, where an angioplasty was done."
+CLM00368,Motor,31100,2026-09-13,2026-09-14,claim_form;driving_license;rc_book;repair_estimate;photos,"My car was rear-ended near a traffic signal in Bengaluru, damaging the bumper and tail lamp."
+CLM00369,Home,106600,2025-09-21,2025-09-30,claim_form;id_proof;property_proof;repair_estimate;weather_report,Cyclonic winds and heavy rain damaged the roof and bedroom of my house in Jaipur.
+CLM00370,Home,33300,2026-08-24,2026-08-30,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices;photos,A voltage surge in Madurai damaged my television and refrigerator.
+CLM00371,Home,176500,2025-12-28,2025-12-31,claim_form;id_proof;property_proof;photos;repair_estimate;weather_report,Cyclonic winds and heavy rain damaged the roof and terrace of my house in Hyderabad.
+CLM00372,Health,64500,2026-08-11,2026-08-12,claim_form;id_proof;hospital_bill;discharge_summary,I was hospitalised in Pune for dengue fever and treated for 5 days.
+CLM00373,Motor,152000,2025-06-09,2025-06-14,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,"I collided with a divider in an office parking lot in Coimbatore; the bonnet, radiator and front bumper were damaged."
+CLM00374,Health,21700,2025-11-19,2025-11-21,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was hospitalised in Ahmedabad for dengue fever and treated for 6 days.
+CLM00375,Health,21800,2025-12-22,2025-12-22,claim_form;id_proof;discharge_summary,I was admitted in Coimbatore with severe food poisoning for 4 days.
+CLM00376,Motor,110000,2026-09-20,2026-09-22,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,"I collided with a divider on the national highway in Coimbatore; the bonnet, radiator and front bumper were damaged."
+CLM00377,Home,35300,2026-01-09,2026-01-17,claim_form;id_proof;property_proof;photos;repair_estimate;purchase_invoices,A pipe burst and water damaged the walls and furniture in the terrace of my flat in Pune.
+CLM00378,Home,192300,2026-01-26,2026-01-30,claim_form;id_proof;property_proof;police_fir;purchase_invoices,Burglars broke into my home in Mumbai and took electronics and valuables.
+CLM00379,Motor,11500,2025-11-20,2025-11-24,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on the national highway in Coimbatore.
+CLM00380,Health,16200,2025-04-09,2025-04-19,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription;pharmacy_bills,I fractured my wrist after a fall at home in Kochi and needed a cast.
+CLM00381,Motor,22600,2025-12-26,2026-02-10,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Delhi.
+CLM00382,Home,35600,2026-04-03,2026-04-07,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices,A voltage surge in Jaipur damaged my television and refrigerator.
+CLM00383,Home,145000,2025-03-15,2025-03-18,claim_form;id_proof;property_proof;photos;repair_estimate,Cyclonic winds and heavy rain damaged the roof and living room of my house in Coimbatore.
+CLM00384,Motor,16800,2026-01-07,2026-01-20,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Delhi.
+CLM00385,Health,15900,2025-08-04,2025-08-12,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Kolkata with severe food poisoning for 2 days.
+CLM00386,Motor,9200,2025-06-09,2025-06-10,claim_form;driving_license;rc_book;repair_estimate;photos;police_report,"My car was rear-ended near a traffic signal in Bengaluru, damaging the bumper and tail lamp."
+CLM00387,Motor,347500,2026-01-01,2026-01-01,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from a parking area in Pune.
+CLM00388,Home,140300,2026-10-09,2026-10-14,claim_form;id_proof;property_proof;police_fir;purchase_invoices,Burglars broke into my home in Coimbatore and took electronics and valuables.
+CLM00389,Health,19900,2026-01-10,2026-01-13,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Kochi with severe food poisoning for 6 days.
+CLM00390,Motor,8300,2026-05-04,2026-08-05,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Chennai and the front fairing and headlight broke.
+CLM00391,Motor,16400,2026-03-24,2026-04-05,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked outside my house in Lucknow.
+CLM00392,Motor,5200,2026-09-20,2026-09-29,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Indore and the front fairing and headlight broke.
+CLM00393,Home,134300,2026-09-25,2026-10-01,claim_form;id_proof;property_proof;police_fir;purchase_invoices,Burglars broke into my home in Ahmedabad and took electronics and valuables.
+CLM00394,Health,191200,2025-08-27,2025-09-03,claim_form;id_proof;discharge_summary;lab_reports;pharmacy_bills,"I had chest pain and was admitted in Pune, where an angioplasty was done."
+CLM00395,Motor,29400,2025-03-24,2025-03-24,claim_form;driving_license;rc_book;repair_estimate;photos;police_report,"My car was rear-ended in a market street in Pune, damaging the bumper and tail lamp."
+CLM00396,Home,41400,2025-05-05,2025-05-15,claim_form;id_proof;property_proof;photos;repair_estimate;purchase_invoices,A pipe burst and water damaged the walls and furniture in the kitchen of my flat in Hyderabad.
+CLM00397,Home,89600,2025-08-02,2025-08-08,claim_form;id_proof;property_proof;photos;repair_estimate;purchase_invoices,A pipe burst and water damaged the walls and furniture in the living room of my flat in Lucknow.
+CLM00398,Health,188000,2025-02-23,2025-02-24,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,"I had chest pain and was admitted in Delhi, where an angioplasty was done."
+CLM00399,Home,15200,2025-02-13,2025-02-14,claim_form;id_proof;property_proof;photos;repair_estimate,A pipe burst and water damaged the walls and furniture in the terrace of my flat in Pune.
+CLM00400,Health,366600,2026-10-03,2026-10-23,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter;pharmacy_bills,"I had chest pain and was admitted in Madurai, where an angioplasty was done."
+CLM00401,Motor,13100,2025-12-22,2025-12-28,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Madurai.
+CLM00402,Home,161800,2025-07-14,2025-07-21,claim_form;id_proof;property_proof;weather_report,Cyclonic winds and heavy rain damaged the roof and terrace of my house in Chennai.
+CLM00403,Health,35700,2026-04-06,2026-04-10,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Delhi with severe food poisoning for 4 days.
+CLM00404,Motor,11600,2026-09-28,2026-12-14,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Coimbatore.
+CLM00405,Motor,118600,2025-04-24,2025-04-30,claim_form;driving_license;rc_book;repair_estimate;photos;police_report,"I collided with a divider near a traffic signal in Ahmedabad; the bonnet, radiator and front bumper were damaged."
+CLM00406,Motor,79400,2026-06-23,2026-06-29,claim_form;driving_license;rc_book;repair_estimate;photos;police_report;towing_receipt,"I collided with a divider near a traffic signal in Chennai; the bonnet, radiator and front bumper were damaged."
+CLM00407,Health,30100,2025-03-23,2025-04-07,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Chennai with severe food poisoning for 6 days.
+CLM00408,Health,384800,2025-11-08,2025-11-15,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,"I had chest pain and was admitted in Delhi, where an angioplasty was done."
+CLM00409,Motor,8800,2025-07-03,2025-07-08,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Bengaluru and the front fairing and headlight broke.
+CLM00410,Health,20900,2025-07-04,2025-07-05,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Madurai with severe food poisoning for 6 days.
+CLM00411,Health,22800,2026-01-16,2026-01-18,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Ahmedabad with severe food poisoning for 6 days.
+CLM00412,Motor,84000,2026-04-09,2026-04-11,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,"I collided with a divider outside my house in Indore; the bonnet, radiator and front bumper were damaged."
+CLM00413,Motor,99600,2025-08-08,2025-10-06,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from a parking area in Madurai.
+CLM00414,Home,351000,2026-08-20,2026-08-22,claim_form;id_proof;property_proof;photos;fire_brigade_report;repair_estimate;purchase_invoices,A short circuit caused a fire in the ground floor of my house in Kochi.
+CLM00415,Motor,22000,2025-06-27,2025-07-06,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Bengaluru.
+CLM00416,Health,353700,2025-05-04,2025-05-07,claim_form;id_proof;hospital_bill;lab_reports;pharmacy_bills,"I had chest pain and was admitted in Jaipur, where an angioplasty was done."
+CLM00417,Home,33600,2025-08-15,2025-08-19,claim_form;id_proof;property_proof;photos;repair_estimate;purchase_invoices,A pipe burst and water damaged the walls and furniture in the terrace of my flat in Ahmedabad.
+CLM00418,Motor,63000,2026-07-16,2026-07-24,claim_form;rc_book;repair_estimate;photos;police_report,"I collided with a divider outside my house in Coimbatore; the bonnet, radiator and front bumper were damaged."
+CLM00419,Motor,28500,2026-07-29,2026-08-03,claim_form;driving_license;rc_book;repair_estimate;photos;police_report,"My car was rear-ended outside my house in Kochi, damaging the bumper and tail lamp."
+CLM00420,Health,256400,2025-11-25,2025-11-27,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,"I had chest pain and was admitted in Pune, where an angioplasty was done."
+CLM00421,Motor,132000,2025-03-29,2025-03-31,claim_form;driving_license;repair_estimate;photos;towing_receipt,"I collided with a divider on the ring road in Lucknow; the bonnet, radiator and front bumper were damaged."
+CLM00422,Motor,17600,2026-07-05,2026-07-07,claim_form;driving_license;rc_book;repair_estimate;photos,"My car was rear-ended in an office parking lot in Jaipur, damaging the bumper and tail lamp."
+CLM00423,Motor,205200,2026-06-24,2026-07-08,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Kochi and water entered the engine of my parked car.
+CLM00424,Motor,7600,2026-11-08,2026-11-08,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Hyderabad and the front fairing and headlight broke.
+CLM00425,Motor,18100,2025-04-12,2025-04-14,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on a flyover in Indore.
+CLM00426,Home,130800,2025-01-19,2025-01-27,claim_form;id_proof;repair_estimate,Cyclonic winds and heavy rain damaged the roof and ground floor of my house in Mumbai.
+CLM00427,Motor,10300,2025-01-31,2025-02-10,claim_form;driving_license;rc_book;repair_invoice,A stone cracked the windshield while I was driving near Ahmedabad.
+CLM00428,Home,85200,2025-08-21,2025-09-02,claim_form;id_proof;property_proof;police_fir;purchase_invoices,Burglars broke into my home in Mumbai and took electronics and valuables.
+CLM00429,Motor,94700,2025-07-27,2025-08-02,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Kolkata and water entered the engine of my parked car.
+CLM00430,Home,269000,2025-11-22,2025-11-22,claim_form;id_proof;property_proof;police_fir;purchase_invoices;photos,Burglars broke into my home in Kolkata and took electronics and valuables.
+CLM00431,Home,33600,2025-06-05,2025-06-13,claim_form;id_proof;property_proof;photos;repair_estimate,A pipe burst and water damaged the walls and furniture in the terrace of my flat in Lucknow.
+CLM00432,Health,41800,2026-01-03,2026-01-09,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was hospitalised in Mumbai for dengue fever and treated for 6 days.
+CLM00433,Motor,14800,2025-05-21,2025-05-25,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked in a market street in Mumbai.
+CLM00434,Motor,7100,2025-07-01,2025-07-02,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Kolkata and the front fairing and headlight broke.
+CLM00435,Home,109600,2026-02-08,2026-02-15,claim_form;id_proof;property_proof;photos;repair_estimate,Cyclonic winds and heavy rain damaged the roof and terrace of my house in Madurai.
+CLM00436,Health,386700,2026-07-26,2026-08-02,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter,"I had chest pain and was admitted in Kochi, where an angioplasty was done."
+CLM00437,Motor,18500,2025-10-29,2025-10-30,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked on the ring road in Pune.
+CLM00438,Health,68000,2025-05-19,2025-05-26,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was hospitalised in Coimbatore for dengue fever and treated for 2 days.
+CLM00439,Motor,21300,2025-11-28,2025-11-28,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Chennai.
+CLM00440,Health,212500,2026-06-08,2026-06-17,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter;pharmacy_bills,"I had chest pain and was admitted in Madurai, where an angioplasty was done."
+CLM00441,Health,147900,2025-02-22,2025-02-23,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription,I underwent an emergency appendix surgery at a hospital in Kochi.
+CLM00442,Motor,21400,2025-01-13,2025-03-17,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Hyderabad.
+CLM00443,Health,27700,2026-09-07,2026-09-07,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was treated for typhoid in Kochi and stayed 5 days in hospital.
+CLM00444,Motor,46600,2026-08-15,2026-09-19,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Jaipur and water entered the engine of my parked car.
+CLM00445,Home,327700,2026-08-10,2026-08-17,claim_form;id_proof;property_proof;police_fir;purchase_invoices;photos,Burglars broke into my home in Bengaluru and took electronics and valuables.
+CLM00446,Health,74100,2026-07-18,2026-10-11,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pharmacy_bills;lab_reports,I underwent an emergency appendix surgery at a hospital in Madurai.
+CLM00447,Motor,390800,2026-10-07,2026-10-07,claim_form;driving_license;rc_book;police_fir;keys_declaration,My vehicle was stolen from a railway station stand in Bengaluru.
+CLM00448,Health,42700,2025-12-29,2026-01-28,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was hospitalised in Madurai for dengue fever and treated for 7 days.
+CLM00449,Home,33700,2025-01-02,2025-01-25,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices;photos,A voltage surge in Kochi damaged my television and refrigerator.
+CLM00450,Motor,333200,2025-07-26,2025-07-26,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from a parking area in Madurai.
+CLM00451,Health,23000,2026-09-23,2026-09-30,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription;pharmacy_bills,I fractured my wrist after a fall at home in Hyderabad and needed a cast.
+CLM00452,Home,73700,2026-07-04,2026-07-09,claim_form;id_proof;property_proof;photos;repair_estimate,A pipe burst and water damaged the walls and furniture in the garage of my flat in Delhi.
+CLM00453,Home,131500,2025-12-06,2026-03-20,claim_form;id_proof;property_proof;photos;repair_estimate,Cyclonic winds and heavy rain damaged the roof and ground floor of my house in Madurai.
+CLM00454,Health,30600,2025-07-11,2025-07-16,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;doctor_prescription,I was treated for typhoid in Bengaluru and stayed 2 days in hospital.
+CLM00455,Health,28600,2025-11-06,2025-11-16,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;doctor_prescription,I was treated for typhoid in Madurai and stayed 2 days in hospital.
+CLM00456,Motor,21900,2026-05-28,2026-08-28,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Bengaluru.
+CLM00457,Motor,8500,2026-11-24,2026-12-10,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Madurai.
+CLM00458,Home,24500,2026-06-18,2026-06-18,claim_form;photos;repair_estimate;purchase_invoices,A pipe burst and water damaged the walls and furniture in the garage of my flat in Coimbatore.
+CLM00459,Health,414800,2025-05-01,2025-05-04,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter;pharmacy_bills,"I had chest pain and was admitted in Chennai, where an angioplasty was done."
+CLM00460,Motor,10200,2025-05-25,2025-05-27,claim_form;driving_license;rc_book;repair_estimate;photos,My two-wheeler skidded on a wet road in Bengaluru and the front fairing and headlight broke.
+CLM00461,Home,257600,2026-01-28,2026-01-28,claim_form;id_proof;property_proof;police_fir,Burglars broke into my home in Mumbai and took electronics and valuables.
+CLM00462,Motor,449300,2025-07-22,2025-07-24,claim_form;driving_license;rc_book;police_fir;keys_declaration,My vehicle was stolen from a railway station stand in Mumbai.
+CLM00463,Health,206400,2025-05-28,2025-06-14,claim_form;id_proof;hospital_bill;discharge_summary,"I had chest pain and was admitted in Lucknow, where an angioplasty was done."
+CLM00464,Home,58300,2025-03-08,2025-03-12,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices;photos,A voltage surge in Delhi damaged my television and refrigerator.
+CLM00465,Health,31700,2025-11-06,2025-11-06,claim_form;xray_report;doctor_prescription;pharmacy_bills,I fractured my wrist after a fall at home in Coimbatore and needed a cast.
+CLM00466,Health,34600,2025-12-17,2025-12-20,claim_form;id_proof;hospital_bill;discharge_summary;pre_authorisation_letter,Cataract surgery was performed on one eye at an eye hospital in Pune.
+CLM00467,Health,151500,2026-04-01,2026-04-05,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;lab_reports,I underwent an emergency appendix surgery at a hospital in Ahmedabad.
+CLM00468,Motor,545900,2025-05-23,2025-05-23,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from a parking area in Jaipur.
+CLM00469,Home,143800,2026-11-27,2026-11-29,claim_form;id_proof;property_proof;photos;fire_brigade_report;purchase_invoices,A short circuit caused a fire in the terrace of my house in Ahmedabad.
+CLM00470,Motor,813700,2025-02-24,2025-02-28,claim_form;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from a railway station stand in Bengaluru.
+CLM00471,Motor,92700,2026-03-22,2026-03-25,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Bengaluru and water entered the engine of my parked car.
+CLM00472,Health,268600,2025-05-18,2025-05-24,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,"I had chest pain and was admitted in Coimbatore, where an angioplasty was done."
+CLM00473,Motor,107000,2026-09-11,2026-09-14,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,"I collided with a divider on the ring road in Mumbai; the bonnet, radiator and front bumper were damaged."
+CLM00474,Home,50400,2026-05-26,2026-05-26,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices;photos,A voltage surge in Coimbatore damaged my television and refrigerator.
+CLM00475,Home,17800,2026-12-09,2026-12-14,claim_form;id_proof;property_proof;photos;repair_estimate;purchase_invoices,A pipe burst and water damaged the walls and furniture in the ground floor of my flat in Kolkata.
+CLM00476,Motor,186800,2026-10-11,2026-10-11,claim_form;driving_license;rc_book;repair_estimate;photos;police_report;towing_receipt,"I collided with a divider near the bus stand in Coimbatore; the bonnet, radiator and front bumper were damaged."
+CLM00477,Health,32100,2026-03-08,2026-03-15,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pharmacy_bills,I was admitted in Jaipur with severe food poisoning for 6 days.
+CLM00478,Motor,19700,2025-03-04,2025-03-08,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked near the bus stand in Hyderabad.
+CLM00479,Health,33200,2025-10-12,2025-10-16,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Jaipur with severe food poisoning for 4 days.
+CLM00480,Motor,57600,2025-06-29,2025-07-02,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,Heavy rain flooded the street in Hyderabad and water entered the engine of my parked car.
+CLM00481,Motor,95600,2026-02-27,2026-03-03,claim_form;driving_license;rc_book;repair_estimate;photos;police_report;towing_receipt,"I collided with a divider in an office parking lot in Coimbatore; the bonnet, radiator and front bumper were damaged."
+CLM00482,Health,109700,2026-04-21,2026-04-21,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;lab_reports,I underwent an emergency appendix surgery at a hospital in Madurai.
+CLM00483,Motor,16300,2026-03-22,2026-03-26,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Madurai.
+CLM00484,Motor,14300,2025-10-07,2025-10-13,claim_form;driving_license;photos,Someone scraped the side doors of my car while it was parked in a market street in Kolkata.
+CLM00485,Motor,12700,2025-07-19,2025-07-25,claim_form;driving_license;rc_book;repair_invoice;photos,A stone cracked the windshield while I was driving near Hyderabad.
+CLM00486,Health,167000,2025-10-18,2025-10-20,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports;pre_authorisation_letter;pharmacy_bills,"I had chest pain and was admitted in Delhi, where an angioplasty was done."
+CLM00487,Motor,25200,2025-05-03,2025-05-10,claim_form;driving_license;rc_book;repair_estimate;photos,"My car was rear-ended on the ring road in Jaipur, damaging the bumper and tail lamp."
+CLM00488,Motor,145100,2025-03-19,2025-03-25,claim_form;driving_license;rc_book;photos;towing_receipt,Heavy rain flooded the street in Kolkata and water entered the engine of my parked car.
+CLM00489,Health,18500,2025-03-03,2025-03-05,claim_form;id_proof;hospital_bill;xray_report;doctor_prescription;pharmacy_bills,I fractured my wrist after a fall at home in Madurai and needed a cast.
+CLM00490,Motor,22300,2025-04-22,2025-04-28,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked near the bus stand in Mumbai.
+CLM00491,Motor,19400,2026-08-09,2026-08-09,claim_form;driving_license;rc_book;repair_estimate;photos,Someone scraped the side doors of my car while it was parked outside my house in Pune.
+CLM00492,Health,40900,2026-02-05,2026-02-12,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was treated for typhoid in Chennai and stayed 7 days in hospital.
+CLM00493,Health,32200,2026-05-09,2026-09-05,claim_form;id_proof;hospital_bill;discharge_summary;lab_reports,I was admitted in Coimbatore with severe food poisoning for 7 days.
+CLM00494,Motor,47900,2025-12-15,2025-12-26,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Delhi and water entered the engine of my parked car.
+CLM00495,Motor,129800,2026-10-08,2026-10-21,claim_form;driving_license;rc_book;police_fir;keys_declaration;non_traceable_certificate,My vehicle was stolen from a parking area in Ahmedabad.
+CLM00496,Health,33800,2025-03-06,2025-03-10,claim_form;id_proof;hospital_bill;discharge_summary;doctor_prescription;pre_authorisation_letter,Cataract surgery was performed on one eye at an eye hospital in Ahmedabad.
+CLM00497,Health,185600,2026-04-15,2026-04-21,claim_form;id_proof;discharge_summary;lab_reports;pre_authorisation_letter,"I had chest pain and was admitted in Coimbatore, where an angioplasty was done."
+CLM00498,Home,14400,2025-02-16,2025-03-03,claim_form;id_proof;property_proof;repair_estimate;purchase_invoices;photos,A voltage surge in Madurai damaged my television and refrigerator.
+CLM00499,Motor,191200,2025-04-19,2025-04-19,claim_form;driving_license;rc_book;repair_estimate;photos;towing_receipt,"I collided with a divider on the national highway in Chennai; the bonnet, radiator and front bumper were damaged."
+CLM00500,Motor,146700,2026-08-13,2026-09-04,claim_form;driving_license;rc_book;repair_estimate;photos,Heavy rain flooded the street in Bengaluru and water entered the engine of my parked car.
