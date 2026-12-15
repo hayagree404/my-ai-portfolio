@@ -1,9 +1,13 @@
 import pandas as pd
 import streamlit as st
 import altair as alt
+from pathlib import Path
+
+DATA_FILE = Path(__file__).parent / "insurance_claims_synthetic.csv"
+
+# DATA_FILE = "insurance_claims_synthetic.csv"
 
 
-DATA_FILE = "insurance_claims_synthetic.csv"
 
 
 @st.cache_data
