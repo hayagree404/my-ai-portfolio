@@ -1,7 +1,7 @@
 # Prompt 04: Zero-shot vs Few-shot
 
 
-**Task:** Classify the customer feedback, query or complaint
+**Task:** Classify the customers mail into feedback, query or complaint
 
 ## Weak prompt (before)
 ```
