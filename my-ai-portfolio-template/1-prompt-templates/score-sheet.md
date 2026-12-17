@@ -26,6 +26,6 @@
 | Copilot |  |
 
 ## Responsible AI checklist
-- [ .] I verified facts against a trusted source
+- [ ] I verified facts against a trusted source
 - [ ] I did not paste personal or confidential data
 - [ ] I recorded where the AI failed, not only where it worked
