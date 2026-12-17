@@ -91,11 +91,13 @@ Importance: It provides food for living things and releases the oxygen we breath
 | Copilot | after | 5 | 5 | 4 | 5 |
 
 ## Failure observed
-summary is big and not easy to read before constraints 
+Summary is big and not easy to read before constraints 
 
 ## Change made
+I used constraints 
 
 ## Result after change
-Improved / No change / Worse
+Improved
 
 ## Honest conclusion
+Constraints improved in delivering exactly what i wanted 
