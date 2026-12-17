@@ -21,8 +21,6 @@ feedback.
 "Great service, thanks!" -> feedback
 "Item arrived broken." -> complaint
 "My order has not arrived." ->
-
-
 ```
 
 ## Scores (1 to 5)
