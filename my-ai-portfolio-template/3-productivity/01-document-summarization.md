@@ -35,6 +35,7 @@ Chandrayaan-3 was India's third Moon mission, launched in July 2023. On 23 Augus
 
 ### Summary 2: about 150 words
 Chandrayaan-3 was India's third Moon mission, launched in July 2023. Learning from the 2019 Chandrayaan-2 lander crash, engineers built the new lander with extra fuel, stronger legs, and improved backup systems. On 23 August 2023, the Vikram lander successfully touched down near the lunar south pole. This achievement made India the fourth nation to land on the Moon and the first to reach the south pole region. Once deployed, the six-wheeled Pragyan rover travelled across the surface, discovering sulphur and several other elements in the lunar soil. Meanwhile, instruments on the lander recorded ground vibrations, measured soil temperature drops below the surface, and completed a short hop test to guide future sample-return and human missions. After operating for one lunar day, both the lander and rover were put into sleep mode. This historic, low-cost mission significantly elevated India's standing in global space exploration.
+
 **Actual word count:** 
 144
 
