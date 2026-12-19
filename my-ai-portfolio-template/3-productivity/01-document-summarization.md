@@ -73,21 +73,17 @@ After completing their planned 14 Earth days of operation, the lander and rover 
 
 ### Observations
 -What detail was lost in the shortest summary? 
-
   India being the fourth country to land, the names Vikram and Pragyan, the cost, and the hop test.
 
 -Did any summary change a number, name or date? 
-
   No numbers, names or dates changed. The 300-word summary changed a meaning: it said the lander and rover completed their 14 Earth days, but the source says that was the     planned life and they went to sleep earlier.
 
 -The 150-word summary also made two claims slightly stronger than the source: "first to reach the south pole region" (source: first to land so close to it) and the hop test  "to guide" future missions (source: technology "could be used").
 
 -Did the tool follow the word limit? 
-
   It stayed under each target (43, 143 and 263 words).
 
 -Did NotebookLM's citations help me find the facts quickly?
-
   Yes
 ## Part B: Research assistance
 
