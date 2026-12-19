@@ -20,6 +20,10 @@ chandrayaan3_source_document.pdf
 
 ### Prompt used
 ```
+Summarise the given source:
+- Maximum __ words
+- Do not add facts that are not
+  in the text
 
 ```
 
