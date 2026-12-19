@@ -1,14 +1,18 @@
 # 01: Document Summarization and Research Assistance
 
-**Tool(s) used:** NotebookLM / Gemini / Claude (delete what you did not use)
+**Tool(s) used:** NotebookLM
+
 **AI helped with:** 
+Summarization and Research
 
 ## Part A: Summaries at three lengths
 
-**Source document:** (title, link or file name)
-**Source length:** (pages or words)
+**Source document:**
+chandrayaan3_source_document.pdf
 
-### How I did it (delete this block after reading)
+**Source length:** 2 pages
+
+### How I did it 
 1. Create a new notebook in NotebookLM and add the source as the only source.
 2. Ask in the chat for each length. Keep the instruction to use only the document.
 3. Paste each summary below. Count the words.
@@ -16,7 +20,7 @@
 
 ### Prompt used
 ```
-paste your prompt here
+
 ```
 
 ### Summary 1: about 50 words
