@@ -72,7 +72,7 @@ After completing their planned 14 Earth days of operation, the lander and rover 
 | 300 words | 3 | 4 | 75% |
 
 ### Observations
-- What detail was lost in the shortest summary? 
+-What detail was lost in the shortest summary? 
 India being the fourth country to land, the names Vikram and Pragyan, the cost, and the hop test.
 
 -Did any summary change a number, name or date? 
