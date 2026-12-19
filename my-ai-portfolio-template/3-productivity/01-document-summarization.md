@@ -1,7 +1,9 @@
 # 01: Document Summarization and Research Assistance
 
-**Tool(s) used:** NotebookLM / Gemini / Claude (delete what you did not use)
+**Tool(s) used:** NotebookLM
+
 **AI helped with:** 
+Summarization and Research
 
 ## Part A: Summaries at three lengths
 
